@@ -1373,5 +1373,15 @@
     "business_summary": "电子装联材料及其配套自动化设备的研发、生产与销售。",
     "business_updated": "2026-12-02",
     "business_source_url": "https://webapi.cninfo.com.cn/"
+  },
+  "920097": {
+    "business_summary": "汽车零部件、工装装备的设计、研发、生产和销售。",
+    "business_updated": "2026-12-08",
+    "business_source_url": "https://webapi.cninfo.com.cn/"
+  },
+  "688815": {
+    "business_summary": "硅光集成芯片的研发、设计及销售。",
+    "business_updated": "2026-12-08",
+    "business_source_url": "https://webapi.cninfo.com.cn/"
   }
 }
