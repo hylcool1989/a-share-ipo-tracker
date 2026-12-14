@@ -1,6 +1,6 @@
 {
-  "as_of": "2026-12-13",
-  "scope_start": "2024-12-13",
+  "as_of": "2026-12-14",
+  "scope_start": "2024-12-14",
   "total": 720,
   "counts": {
     "审核中": 251,
@@ -15,7 +15,7 @@
     "audit": true
   },
   "source_errors": {},
-  "new_events_today": 0,
+  "new_events_today": 2,
   "sources": {
     "issuance": "https://data.eastmoney.com/xg/xg/default_2.html",
     "audit": "https://data.eastmoney.com/xg/ipo/"
