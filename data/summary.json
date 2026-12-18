@@ -1,21 +1,21 @@
 {
-  "as_of": "2026-12-18",
-  "scope_start": "2024-12-18",
+  "as_of": "2026-12-19",
+  "scope_start": "2024-12-19",
   "total": 724,
   "counts": {
-    "审核中": 266,
+    "审核中": 270,
     "待发行/上市": 4,
-    "审核中止": 137,
+    "审核中止": 130,
     "待核验": 39,
-    "已上市": 264,
-    "已终止": 14
+    "已上市": 263,
+    "已终止": 18
   },
   "source_ok": {
     "issuance": true,
     "audit": true
   },
   "source_errors": {},
-  "new_events_today": 24,
+  "new_events_today": 36,
   "sources": {
     "issuance": "https://data.eastmoney.com/xg/xg/default_2.html",
     "audit": "https://data.eastmoney.com/xg/ipo/"
