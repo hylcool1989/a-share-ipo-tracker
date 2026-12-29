@@ -1408,5 +1408,10 @@
     "business_summary": "OLED前端材料的研发、生产和销售。",
     "business_updated": "2026-12-26",
     "business_source_url": "https://webapi.cninfo.com.cn/"
+  },
+  "301700": {
+    "business_summary": "芯片设计、晶圆制造、封装等半导体的检测。",
+    "business_updated": "2026-12-30",
+    "business_source_url": "https://webapi.cninfo.com.cn/"
   }
 }
