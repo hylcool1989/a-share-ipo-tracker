@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01",
-  "scope_start": "2025-01-01",
+  "as_of": "2027-01-02",
+  "scope_start": "2025-01-02",
   "total": 772,
   "counts": {
     "审核中": 364,
@@ -15,7 +15,7 @@
     "audit": true
   },
   "source_errors": {},
-  "new_events_today": 151,
+  "new_events_today": 0,
   "sources": {
     "issuance": "https://data.eastmoney.com/xg/xg/default_2.html",
     "audit": "https://data.eastmoney.com/xg/ipo/"
